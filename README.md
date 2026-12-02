@@ -65,19 +65,7 @@ The previews are frames extracted from the corresponding simulations. The adapti
 
 Conceptual overview of the mobile-manipulator control architecture (dynamic/adaptive case):
 
-```mermaid
-flowchart TD
-    R[Task-space reference] --> K[Kinematic controller]
-    K --> V[Reference quasi-velocities]
-    V --> D[Backstepping controller]
-    D --> P[Constrained mobile-manipulator dynamics]
-    P --> S[Configuration and quasi-velocities]
-    S --> K
-    S --> D
-    S --> A[Online parameter adaptation]
-    V --> A
-    A --> D
-```
+![Conceptual control architecture for the dynamic and adaptive mobile manipulator](images/control-architecture.png)
 
 The adaptation block is active in the adaptive-control case.
 
