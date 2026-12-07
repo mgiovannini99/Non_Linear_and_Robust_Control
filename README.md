@@ -1,13 +1,3 @@
-
-
-
-
-https://github.com/user-attachments/assets/51b9e810-9bfc-48d2-ad82-e0e97f68484c
-
-
-
-https://github.com/user-attachments/assets/3cbc41f9-9056-4e75-8e57-55a8181dea23
-
 # Nonlinear and Adaptive Robot Control
 
 This academic project was developed during the Master's degree in Robotics and Automation Engineering at the University of Pisa, as part of the Robot Control course.
@@ -24,11 +14,11 @@ Kinematic modeling, Jacobian-based control and damped pseudoinverse techniques.
 
 #### Posture Regulation
 
-<!-- Upload posture regulation video here -->
+https://github.com/user-attachments/assets/dfb0d284-e94c-4ed6-8a55-e1d17c1d4189
 
 #### Path Following
 
-<!-- Upload kinematic path following video here -->
+https://github.com/user-attachments/assets/25932589-4360-4da2-9bfb-ce1c5b020b5a
 
 ### Dynamic Control
 
@@ -36,17 +26,17 @@ Dynamic modeling and Lyapunov-based backstepping control for trajectory tracking
 
 #### Path Following
 
-<!-- Upload dynamic path following video here -->
+https://github.com/user-attachments/assets/b4929dc0-7d8c-4f3c-8bf4-e3a2bf979de1
 
 #### Trajectory Tracking
 
-<!-- Upload dynamic trajectory tracking video here -->
+https://github.com/user-attachments/assets/48f35e67-8b39-4d90-b1d2-71aa665782e8
 
 ### Adaptive Control
 
 Adaptive backstepping with online estimation of uncertain dynamic parameters, nonlinear observability analysis and reference trajectory design to improve parameter excitation. The modified trajectory reduced the base yaw inertia estimation error from 11.54% to 7.83%.
 
-<!-- Upload adaptive control video here -->
+https://github.com/user-attachments/assets/facfa81e-7bcb-448f-b152-75779c2eb8f0
 
 ## Kinematic Bicycle Model
 
@@ -54,15 +44,24 @@ Trajectory tracking using dynamic feedback linearization and LQR.
 
 ### Circular Trajectory
 
-<!-- Upload circular trajectory video here -->
+
+
+https://github.com/user-attachments/assets/4f3b272e-3d43-4072-9755-3859e319c946
+
+
 
 ### Elliptical Trajectory
 
-<!-- Upload elliptical trajectory video here -->
+
+https://github.com/user-attachments/assets/dc19190e-d5b4-4083-b4bc-552faa990010
+
+
 
 ### Lissajous Trajectory
 
-<!-- Upload Lissajous trajectory video here -->
+
+https://github.com/user-attachments/assets/f0a74b15-9904-482c-8e89-237db9d413f1
+
 
 ## Technologies and Methods
 
